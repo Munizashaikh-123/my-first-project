@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary navbar-light background border-bottom border-black pb-3">
+        <div class="container-fluid">
+            <a class="navbar-brand ms-5 ps-5 justify-content-lg-end" href="#"><img src="images/logo-CF3gF4eH.svg" alt=""
+                    class="w-100"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav   mb-lg-0 justify-content-lg-between gap-4 mx-auto ">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-black" href="cars.html">Cars</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-black" href="mybooking.html">My Booking</a>
+                    </li>
+
+
+                </ul>
+                <form class="d-flex justify-content-lg-start me-5" role="search">
+                    <div class="position-relative">
+                        <input class="form-control me-2 text-black" type="search" placeholder="Search Products"
+                            aria-label="Search" />
+                        <i
+                            class="fa-solid fa-magnifying-glass position-absolute end-0 top-50 translate-middle-y me-3"></i>
+                    </div>
+                    <button type="button" class="btn btn-primary me-5 px-4 ">Login</button>
+
+
+                </form>
+
+
+            </div>
+        </div>
+
+    </nav>
+
+
+
+    <!-- this is main start -->
+    <main>
+
+        <section class="container-fluid background ">
+            <p class="h1 text-black fw-bolder text-center p-5 "> Luxury cars on Rent</p>
+            <div class="form-border">
+                <form action="" class="d-flex justify-content-center flex-wrap pt-3 pb-3 row gap-5 ">
+                    <div class="col-12 col-md-2 text-center">
+                        <li class=" dropdown list-unstyled">
+                            <a class="dropdown-toggle text-black text-decoration-none" href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Pickup Location
+                            </a>
+                            <br>
+                            <label for="" class="text-nowrap">Please Select Location</label>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">New York</a></li>
+                                <li><a class="dropdown-item" href="#">Los Angeles</a></li>
+                                <li><a class="dropdown-item" href="#">Chicago</a></li>
+                                <li><a class="dropdown-item" href="#">Hoston</a></li>
+                            </ul>
+                    </div>
+                    <div class="col-12 col-md-2 text-center">
+                        <label for="pick-date">Pick-up Date</label> <br>
+                        <input type="date" name="pick-date" id="pick-date">
+
+                    </div>
+                    <div class="col-12 col-md-2 text-center">
+                        <label for="reture-date">Reture Date</label> <br>
+                        <input type="date" name="reture-date" id="reture-date">
+
+                    </div>
+                    <div class="col-4 col-md-2 text-center text-nowrap">
+                        <button type="button" class="btn btn-primary  ms-4 px-4 pt-2"><i
+                                class="fa-solid fa-magnifying-glass w-25"></i>Search</button>
+                    </div>
+            </div>
+            </form>
+            </div>
+
+            <img src="main_car-hpkzbezO.png" alt="" class="w-75 d-block mx-auto py-5">
+
+        </section>
+
+        <!-- card section start -->
+        <section class="container bg-white">
+            <p class="h1 text-black fw-bolder text-center p-4 mt-5 "> Featured Vehicle</p>
+            <p class="mb-5 text-center">Explore our selection of premium vehicles available for your next adventure</p>
+            <div class="row g-4 justify-content-center justify-content-lg-start px-md-5"
+                style="padding-left: 5%; padding-right: 5%;">
+                <div class="col-12 col-md-4" style="width: 20rem;">
+                    <div class="card border-0 card-shadow card-zoom-wrapper overflow-hidden  ">
+                        <img src="images/car_image1-Csb8-4hg.png" alt="" class="card-img-top" style=" height: 160px; object-fit: cover;
+                            object-position: top;">
+                        <div class="position-relative">
+                            <p
+                                class="z-n2 position-absolute bottom-0 end-0 bg-black text-white  w-25 rounded py-1 me-2">
+                                $300/day</p>
+                        </div>
+                        <p class="h4 ms-2 text-black fw-bold"> BMW X5</p>
+                        <p class="p-2">SUV.2006</p>
+                        <div class="d-flex justify-content-between p-2">
+                            <p> <i class="fa-regular fa-user"></i></p>
+                            <p><i class="fa-solid fa-gas-pump"></i>Hybrid</p>
+                        </div>
+                        <div class="d-flex gap-5 p-2">
+                            <p><i class="fa-solid fa-car"></i>Semi Automatic</p>
+                            <p><i class="fa-solid fa-location-pin"></i>Location</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- card1 -->
+
+
+                <div class="col-12 col-md-4" style="width: 20rem;">
+                    <div class="card border-0 card-shadow  card-zoom-wrapper overflow-hidden  ">
+                        <div class="position-relative">
+                            <img src="images/car_image2-CSZrUwFM.png" alt="" class="card-img-top" style=" height: 160px; object-fit: cover;
+                            object-position: top;">
+                            <p class="z-n3 position-absolute bottom-0 end-0 bg-black text-white w-25 rounded py-1 me-2">
+                                $300/day</p>
+                        </div>
+                        <p class="h4 ms-2 text-black fw-bold">Toyota Corolla</p>
+                        <p class="p-2">Seden.2021</p>
+                        <div class="d-flex justify-content-between p-2">
+                            <p> <i class="fa-regular fa-user"></i></p>
+                            <p><i class="fa-solid fa-gas-pump"></i>Hybrid</p>
+                        </div>
+                        <div class="d-flex gap-5 p-2">
+                            <p><i class="fa-solid fa-car"></i>Semi Automatic</p>
+                            <p><i class="fa-solid fa-location-pin"></i>Location</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- card2 -->
+
+                <div class="col-12 col-md-4" style="width: 20rem;">
+                    <div class="card border-0 card-shadow  card-zoom-wrapper overflow-hidden  ">
+                        <div class="position-relative">
+                            <img src="images/car_image3-DuXKQfKm.png" alt="" class="card-img-top" style=" height: 160px; object-fit: cover;
+                            object-position: top;">
+                            <p
+                                class="z-n2 position-absolute bottom-0 end-0 bg-black text-white  w-25 rounded py-1 me-2">
+                                $300/day</p>
+                        </div>
+                        <p class="h4 ms-2 text-black fw-bold">Jeep Wrangler</p>
+                        <p class="p-2">SUV.2023</p>
+                        <div class="d-flex justify-content-between p-2">
+                            <p> <i class="fa-regular fa-user"></i></p>
+                            <p><i class="fa-solid fa-gas-pump"></i>Hybrid</p>
+                        </div>
+                        <div class="d-flex gap-5 p-2">
+                            <p><i class="fa-solid fa-car"></i>Semi Automatic</p>
+                            <p><i class="fa-solid fa-location-pin"></i>Location</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- card3 -->
+                <div class="col-12 col-md-4" style="width: 20rem;">
+                    <div class="card border-0 card-shadow card-zoom-wrapper overflow-hidden  ">
+                        <div class="position-relative">
+                            <img src="images/car_image4-YvfLgyPI.png" alt="" class="card-img-top" style=" height: 160px; object-fit: cover;
+                            object-position: top;">
+
+                            <p
+                                class="z-n2 position-absolute bottom-0 end-0 bg-black text-white  w-25 rounded py-1 me-2">
+                                $300/day</p>
+                        </div>
+                        <p class="h4 ms-2 text-black fw-bold">Ford Neo 6</p>
+                        <p class="p-2">Seden.2022</p>
+                        <div class="d-flex justify-content-between p-2">
+                            <p> <i class="fa-regular fa-user"></i></p>
+                            <p><i class="fa-solid fa-gas-pump"></i>Hybrid</p>
+                        </div>
+                        <div class="d-flex gap-5 p-2">
+                            <p><i class="fa-solid fa-car"></i>Semi Automatic</p>
+                            <p><i class="fa-solid fa-location-pin"></i>Location</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button type="button"
+                class="btn bg-transparent border-2 border border-black btn-hover d-block mx-auto px-4 my-5 mb-5">Explore
+                All
+                Cars <i class="fa-solid fa-arrow-right-long"></i></button>
+        </section>
+        <!-- card section end -->
+
+
+        <!-- luxury car start -->
+        <section class="container mx-auto luxury-car pb-4 ">
+            <div class="d-flex justify-content-around   pt-5 flex-wrap flex-md-nowrap">
+                <div class="ps-3">
+                    <p class="text-white h2">Do you Own a Luxury Car?</p>
+                    <p>Monetiz your vehicle effortlessley by listing it on carRental.. <br>
+
+                        We take care of insurance, driver verification and secure payments_ so you can earn passive
+                        income,
+                        stress_free..</p>
+                    <button class="text-primary bg-white border-0 rounded p-1 px-2">List Your Car</button>
+                </div>
+                <div><img src="https://car-rental-three-delta.vercel.app/assets/banner_car_image-B9uXTQkB.png" alt=""
+                        class="w-75"></div>
+            </div>
+        </section>
+
+
+        <!-- luxury car end -->
+
+        <!-- customer say start -->
+        <section class="container">
+
+            <p class="h1 text-black fw-bolder text-center  mt-5 ">What our Customers Say</p>
+            <p class="text-center">Discover why discerning travellers choose StayVenture for their luxury accommodation
+                <br> around the world
+            </p>
+            <div class="row justify-content-lg-center justify-content-center mt-5 g-4 ">
+                <!-- card 1 -->
+                <div class="col-12 col-md-4">
+                    <div class="card border-0 bg-transparent card-shadow card-lift mx-auto"
+                        style="width: 18rem; height: 300px;">
+
+                        <div class="d-flex justify-content-start gap-2 align-item ">
+                            <img src="https://car-rental-three-delta.vercel.app/assets/testimonial_image_1-CoRIPhVu.png"
+                                alt="" style="width: 45px; height: 45px; border-radius: 50%; " class="m-3">
+
+                            <div class="p-3">
+                                <p class="h5 text-black">Emma Rodriguez</p>
+                                <p>Barcelona, Spain</p>
+                            </div>
+                        </div>
+                        <div class="d-flex ms-3 text-primary ">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="p-4">"I've rented cars from various companies, but the experience with CarRental was
+                            exceptional."</p>
+                    </div>
+                </div>
+                <!-- card 2 -->
+
+
+
+                <div class="col-12 col-md-4">
+                    <div class="card border-0 bg-transparent card-shadow card-lift mx-auto"
+                        style="width: 18rem;height: 300px;">
+
+                        <div class="d-flex justify-content-start gap-2 align-item ">
+                            <img src="https://car-rental-three-delta.vercel.app/assets/testimonial_image_2-CKWN3yCB.png"
+                                alt="" style="width: 45px; height: 45px; border-radius: 50%; " class="m-3">
+
+                            <div class="p-3">
+                                <p class="h5 text-black">John Smith</p>
+                                <p>Sydney, Australia</p>
+                            </div>
+                        </div>
+                        <div class="d-flex ms-3 text-primary ">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="p-4">"CarRental made my trip so much easier. The car was delivered right to my door,
+                            and the customer service was fantastic."</p>
+                    </div>
+                </div>
+
+
+                <!-- card 3 -->
+
+                <div class="col-12 col-md-3 ">
+                    <div class="card border-0 bg-transparent card-shadow card-lift mx-auto"
+                        style="width: 18rem; height: 300px;">
+
+                        <div class="d-flex justify-content-start gap-2 align-item ">
+                            <img src="https://car-rental-three-delta.vercel.app/assets/testimonial_image_1-CoRIPhVu.png"
+                                alt="" style="width: 45px; height: 45px; border-radius: 50%; " class="m-3">
+
+                            <div class="p-3">
+                                <p class="h5 text-black">Sophia Lee</p>
+                                <p>Seoul, South Korea</p>
+                            </div>
+                        </div>
+                        <div class="d-flex ms-3 text-primary ">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="p-4">"Fantastic experience! From start to finish, the team was professional,
+                            responsive, and genuinely cared about delivering great results."</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- customer say end -->
+
+
+        <!-- never miss deal start -->
+
+        <section class="container-fluid">
+            <p class="h1 text-black fw-bolder text-center p-4 mt-5">Never Miss a Deal!</p>
+            <p class="text-center">Subscribe to get the latest offers, new arrivals, and exclusive discounts</p>
+
+            <form action="" class="d-flex justify-content-center mt-5 flex-wrap">
+                <input type="search" name="search" id="search" placeholder="Enter your email id"
+                    class="px-5 py-1 text-start mb-5" style="width: 400px;">
+                <button type="button" class="btn btn-primary px-5 py-3 mb-5">Subscribe</button>
+
+            </form>
+        </section>
+
+
+        <!-- never miss deal end -->
+
+        <!-- footer start -->
+        <footer class="container-fluid">
+            <div class="row  p-4 justify-content-lg-around">
+                <div class="col-12 col-md-4 pb-3">
+                    <img src="https://car-rental-three-delta.vercel.app/assets/logo-CF3gF4eH.svg"
+                        class="img-fluid w-50 mb-3" alt="">
+                    <p>Premium car rental service with a wide selection of luxury and everyday vehicles for all your
+                        driving needs.</p>
+                    <i class="fa-brands fa-facebook-f fs-4"></i>
+                    <i class="fa-brands fa-twitter fs-4"></i>
+                    <i class="fa-brands fa-youtube fs-4"></i>
+                    <i class="fa-brands fa-instagram fs-4 mt-3"></i>
+                </div>
+                <!-- left center -->
+                <div class="col-12 col-md-2  pb-3">
+                    <p class="h4 fw-bold">Quicks links</p>
+                    <a href="#" class="text-black text-decoration-none">Home</a> <br>
+                    <a href="#" class="text-black text-decoration-none">Browse Car</a>
+                    <a href="#" class="text-black text-decoration-none">List your Cars</a>
+                    <a href="#" class="text-black text-decoration-none">About Us</a>
+                </div>
+                <!-- right center -->
+                <div class="col-12 col-md-2  pb-3">
+                    <p class="h4 fw-bold">Resources</p>
+                    <a href="#" class="text-black text-decoration-none ">Help Center</a> <br>
+                    <a href="#" class="text-black text-decoration-none">Term Of Services</a>
+                    <a href="#" class="text-black text-decoration-none">Privacy Policy</a>
+                    <a href="#" class="text-black text-decoration-none">Insurance</a>
+                </div>
+                <!-- left center -->
+                <div class="col-12 col-md-2  pb-3">
+                    <p class="h4 fw-bold">Contact</p>
+                    <a href="#" class="text-black text-decoration-none">1234 Luxury Drive</a> <br>
+                    <a href="#" class="text-black text-decoration-none ">San Francisco,CA4562</a>
+                    <a href="#" class="text-black text-decoration-none ">012234455667</a>
+                    <a href="mailto:info@gmail.com"></a>
+                </div>
+
+        </footer>
+        <!-- footer end -->
+
+        <hr>
+        <br>
+        <hr>
+
+        <!-- copyright start -->
+        <section class="container-fluid">
+            <div class="row">
+                <div class="d-flex justify-content-around  flex-wrap ">
+                    <div>
+                        <p>&copy; 2026 PrebuiltUI. All rights reserved.</p>
+                    </div>
+                    <div class="d-flex">
+                        <p class="pe-2">Privacy</p>
+                        <p class="border-start border-2 px-3 border-black">Terms</p>
+                        <p class="border-start border-2 px-3 border-black">Cookies</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+        <!-- copyright end -->
+</main>
+
+
+ <!-- this is main end -->
+
+
+
+<script src="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
